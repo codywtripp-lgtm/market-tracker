@@ -101,3 +101,11 @@ sp_lead|Celery|New York|down|2026-11-23,2026-11-26,sp_lead,Celery,New York,down,
 sp_lead|Celery|Chicago|down|2026-11-23,2026-11-26,sp_lead,Celery,Chicago,down,Celery: shipping point down 11% this week; Chicago hasn't followed yet (+5% this week).
 usda_tone|Tomatoes|New York|up|2026-11-23,2026-11-26,usda_tone,Tomatoes,New York,up,"Tomatoes: USDA reporters in New York call the market higher (“Market mature greens slightly higher, others steady”)."
 sp_lead|Celery|Los Angeles|down|2026-11-23,2026-11-26,sp_lead,Celery,Los Angeles,down,Celery: shipping point down 11% this week; Los Angeles hasn't followed yet (+23% this week).
+"sp_lead|Lettuce, Romaine|Chicago|down|2026-11-30",2026-12-01,sp_lead,"Lettuce, Romaine",Chicago,down,"Lettuce, Romaine: shipping point down 13% this week; Chicago hasn't followed yet (-2% this week)."
+sp_lead|Broccoli|Chicago|down|2026-11-30,2026-12-01,sp_lead,Broccoli,Chicago,down,Broccoli: shipping point down 10% this week; Chicago hasn't followed yet (-2% this week).
+"usda_tone|Tomatoes, Plum Type|New York|up|2026-11-30",2026-12-01,usda_tone,"Tomatoes, Plum Type",New York,up,"Tomatoes, Plum Type: USDA reporters in New York call the market higher (“Market slightly higher”)."
+sp_lead|Broccoli|New York|down|2026-11-30,2026-12-01,sp_lead,Broccoli,New York,down,Broccoli: shipping point down 10% this week; New York hasn't followed yet (+4% this week).
+sp_lead|Celery|New York|down|2026-11-30,2026-12-01,sp_lead,Celery,New York,down,Celery: shipping point down 18% this week; New York hasn't followed yet (+8% this week).
+sp_lead|Celery|Chicago|down|2026-11-30,2026-12-01,sp_lead,Celery,Chicago,down,Celery: shipping point down 18% this week; Chicago hasn't followed yet (+5% this week).
+usda_tone|Tomatoes|New York|up|2026-11-30,2026-12-01,usda_tone,Tomatoes,New York,up,"Tomatoes: USDA reporters in New York call the market higher (“Market mature greens slightly higher, others steady”)."
+sp_lead|Celery|Los Angeles|down|2026-11-30,2026-12-01,sp_lead,Celery,Los Angeles,down,Celery: shipping point down 18% this week; Los Angeles hasn't followed yet (+23% this week).
