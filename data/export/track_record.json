@@ -1,22 +1,22 @@
 {
- "asOf": "2026-12-01",
+ "asOf": "2026-12-02",
  "forecasts_live": {
-  "scored": 4344,
+  "scored": 4358,
   "since": "2026-09-21",
-  "in_range_pct": 75.5,
-  "miss_pct": 11.2,
-  "no_change_miss_pct": 13.0
+  "in_range_pct": 75.6,
+  "miss_pct": 11.1,
+  "no_change_miss_pct": 12.9
  },
  "forecasts_backtest": {
   "years": "2021-2026",
   "by_horizon": {
    "1": {
     "miss_pct": 4.9,
-    "no_change_miss_pct": 5.9
+    "no_change_miss_pct": 5.8
    },
    "2": {
     "miss_pct": 8.7,
-    "no_change_miss_pct": 10.0
+    "no_change_miss_pct": 9.9
    },
    "3": {
     "miss_pct": 11.5,
@@ -24,10 +24,10 @@
    },
    "4": {
     "miss_pct": 13.6,
-    "no_change_miss_pct": 15.4
+    "no_change_miss_pct": 15.3
    }
   },
-  "range_coverage_pct": 82.3
+  "range_coverage_pct": 82.2
  },
  "alerts": {
   "issued": 110,
