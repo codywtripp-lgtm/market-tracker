@@ -1,32 +1,6 @@
 {
- "asOf": "2026-12-02",
+ "asOf": "2026-12-03",
  "alerts": [
-  {
-   "signal": "sp_lead",
-   "commodity": "Celery",
-   "market": "New York",
-   "direction": "down",
-   "headline": "Celery: shipping point down 13% this week; New York hasn't followed yet (+1% this week).",
-   "expect": "Expect New York prices to fall within ~2 weeks.",
-   "record": "New York followed 17 of the last 25 times (normally 34%).",
-   "hit_rate": 0.68,
-   "sp_change": -13.0,
-   "terminal_change": 1.1,
-   "id": "sp_lead|Celery|New York|down|2026-11-30"
-  },
-  {
-   "signal": "sp_lead",
-   "commodity": "Celery",
-   "market": "Chicago",
-   "direction": "down",
-   "headline": "Celery: shipping point down 13% this week; Chicago hasn't followed yet (+8% this week).",
-   "expect": "Expect Chicago prices to fall within ~2 weeks.",
-   "record": "Chicago followed 20 of the last 30 times (normally 31%).",
-   "hit_rate": 0.667,
-   "sp_change": -13.0,
-   "terminal_change": 8.1,
-   "id": "sp_lead|Celery|Chicago|down|2026-11-30"
-  },
   {
    "signal": "usda_tone",
    "commodity": "Tomatoes",
@@ -37,19 +11,6 @@
    "record": "That happened 37 of the last 56 times (normally 30%).",
    "hit_rate": 0.661,
    "id": "usda_tone|Tomatoes|New York|up|2026-11-30"
-  },
-  {
-   "signal": "sp_lead",
-   "commodity": "Celery",
-   "market": "Los Angeles",
-   "direction": "down",
-   "headline": "Celery: shipping point down 13% this week; Los Angeles hasn't followed yet (+0% this week).",
-   "expect": "Expect Los Angeles prices to fall within ~2 weeks.",
-   "record": "Los Angeles followed 13 of the last 20 times (normally 34%).",
-   "hit_rate": 0.65,
-   "sp_change": -13.0,
-   "terminal_change": 0.0,
-   "id": "sp_lead|Celery|Los Angeles|down|2026-11-30"
   }
  ]
 }
