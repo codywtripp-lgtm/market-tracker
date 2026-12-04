@@ -1,9 +1,9 @@
 {
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "forecasts_live": {
-  "scored": 4346,
+  "scored": 4339,
   "since": "2026-09-21",
-  "in_range_pct": 75.5,
+  "in_range_pct": 75.6,
   "miss_pct": 11.1,
   "no_change_miss_pct": 13.0
  },
@@ -27,7 +27,7 @@
     "no_change_miss_pct": 15.4
    }
   },
-  "range_coverage_pct": 82.2
+  "range_coverage_pct": 82.3
  },
  "alerts": {
   "issued": 110,
