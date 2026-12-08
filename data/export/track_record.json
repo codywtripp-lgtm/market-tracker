@@ -1,17 +1,17 @@
 {
- "asOf": "2026-12-06",
+ "asOf": "2026-12-08",
  "forecasts_live": {
-  "scored": 4343,
+  "scored": 6193,
   "since": "2026-09-21",
-  "in_range_pct": 75.6,
-  "miss_pct": 11.1,
-  "no_change_miss_pct": 13.0
+  "in_range_pct": 78.0,
+  "miss_pct": 10.5,
+  "no_change_miss_pct": 12.3
  },
  "forecasts_backtest": {
   "years": "2021-2026",
   "by_horizon": {
    "1": {
-    "miss_pct": 5.0,
+    "miss_pct": 4.9,
     "no_change_miss_pct": 5.9
    },
    "2": {
@@ -23,45 +23,75 @@
     "no_change_miss_pct": 13.0
    },
    "4": {
-    "miss_pct": 13.7,
+    "miss_pct": 13.6,
     "no_change_miss_pct": 15.4
    }
   },
   "range_coverage_pct": 82.2
  },
  "alerts": {
-  "issued": 110,
-  "decided": 83,
-  "came_true": 58,
-  "pending": 26,
+  "issued": 116,
+  "decided": 94,
+  "came_true": 64,
+  "pending": 21,
   "recent": [
    {
-    "first_seen": "2026-12-01",
-    "commodity": "Celery",
-    "market": "Los Angeles",
-    "direction": "down",
-    "signal": "sp_lead",
-    "headline": "Celery: shipping point down 18% this week; Los Angeles hasn't followed yet (+23% this week).",
-    "status": "pending",
-    "moved_pct": NaN
-   },
-   {
-    "first_seen": "2026-12-01",
+    "first_seen": "2026-12-08",
     "commodity": "Tomatoes",
     "market": "New York",
     "direction": "up",
     "signal": "usda_tone",
-    "headline": "Tomatoes: USDA reporters in New York call the market higher (\u201cMarket mature greens slightly higher, others steady\u201d).",
+    "headline": "Tomatoes: USDA reporters in New York call the market higher (\u201cMarket mature greens slightly higher, others about steady\u201d).",
     "status": "pending",
     "moved_pct": NaN
    },
    {
-    "first_seen": "2026-12-01",
+    "first_seen": "2026-12-08",
+    "commodity": "Tomatoes, Plum Type",
+    "market": "Chicago",
+    "direction": "up",
+    "signal": "sp_lead",
+    "headline": "Tomatoes, Plum Type: shipping point up 26% this week; Chicago hasn't followed yet (+2% this week).",
+    "status": "pending",
+    "moved_pct": NaN
+   },
+   {
+    "first_seen": "2026-12-08",
+    "commodity": "Celery",
+    "market": "Los Angeles",
+    "direction": "up",
+    "signal": "sp_lead",
+    "headline": "Celery: shipping point up 15% this week; Los Angeles hasn't followed yet (+0% this week).",
+    "status": "pending",
+    "moved_pct": NaN
+   },
+   {
+    "first_seen": "2026-12-08",
     "commodity": "Celery",
     "market": "Chicago",
-    "direction": "down",
+    "direction": "up",
     "signal": "sp_lead",
-    "headline": "Celery: shipping point down 18% this week; Chicago hasn't followed yet (+5% this week).",
+    "headline": "Celery: shipping point up 15% this week; Chicago hasn't followed yet (+2% this week).",
+    "status": "pending",
+    "moved_pct": NaN
+   },
+   {
+    "first_seen": "2026-12-08",
+    "commodity": "Tomatoes, Plum Type",
+    "market": "New York",
+    "direction": "up",
+    "signal": "sp_lead",
+    "headline": "Tomatoes, Plum Type: shipping point up 26% this week; New York hasn't followed yet (+1% this week).",
+    "status": "pending",
+    "moved_pct": NaN
+   },
+   {
+    "first_seen": "2026-12-08",
+    "commodity": "Celery",
+    "market": "New York",
+    "direction": "up",
+    "signal": "sp_lead",
+    "headline": "Celery: shipping point up 15% this week; New York hasn't followed yet (+0% this week).",
     "status": "pending",
     "moved_pct": NaN
    },
@@ -77,11 +107,11 @@
    },
    {
     "first_seen": "2026-12-01",
-    "commodity": "Broccoli",
-    "market": "New York",
+    "commodity": "Lettuce, Romaine",
+    "market": "Chicago",
     "direction": "down",
     "signal": "sp_lead",
-    "headline": "Broccoli: shipping point down 10% this week; New York hasn't followed yet (+4% this week).",
+    "headline": "Lettuce, Romaine: shipping point down 13% this week; Chicago hasn't followed yet (-2% this week).",
     "status": "pending",
     "moved_pct": NaN
    },
@@ -98,6 +128,16 @@
    {
     "first_seen": "2026-12-01",
     "commodity": "Broccoli",
+    "market": "New York",
+    "direction": "down",
+    "signal": "sp_lead",
+    "headline": "Broccoli: shipping point down 10% this week; New York hasn't followed yet (+4% this week).",
+    "status": "pending",
+    "moved_pct": NaN
+   },
+   {
+    "first_seen": "2026-12-01",
+    "commodity": "Broccoli",
     "market": "Chicago",
     "direction": "down",
     "signal": "sp_lead",
@@ -107,11 +147,31 @@
    },
    {
     "first_seen": "2026-12-01",
-    "commodity": "Lettuce, Romaine",
+    "commodity": "Celery",
     "market": "Chicago",
     "direction": "down",
     "signal": "sp_lead",
-    "headline": "Lettuce, Romaine: shipping point down 13% this week; Chicago hasn't followed yet (-2% this week).",
+    "headline": "Celery: shipping point down 18% this week; Chicago hasn't followed yet (+5% this week).",
+    "status": "pending",
+    "moved_pct": NaN
+   },
+   {
+    "first_seen": "2026-12-01",
+    "commodity": "Tomatoes",
+    "market": "New York",
+    "direction": "up",
+    "signal": "usda_tone",
+    "headline": "Tomatoes: USDA reporters in New York call the market higher (\u201cMarket mature greens slightly higher, others steady\u201d).",
+    "status": "pending",
+    "moved_pct": NaN
+   },
+   {
+    "first_seen": "2026-12-01",
+    "commodity": "Celery",
+    "market": "Los Angeles",
+    "direction": "down",
+    "signal": "sp_lead",
+    "headline": "Celery: shipping point down 18% this week; Los Angeles hasn't followed yet (+23% this week).",
     "status": "pending",
     "moved_pct": NaN
    },
@@ -132,8 +192,8 @@
     "direction": "up",
     "signal": "usda_tone",
     "headline": "Tomatoes: USDA reporters in New York call the market higher (\u201cMarket mature greens slightly higher, others steady\u201d).",
-    "status": "pending",
-    "moved_pct": NaN
+    "status": "did not happen",
+    "moved_pct": -10.2
    },
    {
     "first_seen": "2026-11-26",
@@ -157,26 +217,6 @@
    },
    {
     "first_seen": "2026-11-25",
-    "commodity": "Tomatoes",
-    "market": "Los Angeles",
-    "direction": "down",
-    "signal": "usda_tone",
-    "headline": "Tomatoes: USDA reporters in Los Angeles call the market lower (\u201cMarket california san diego county lower; others about steady\u201d).",
-    "status": "pending",
-    "moved_pct": NaN
-   },
-   {
-    "first_seen": "2026-11-25",
-    "commodity": "Broccoli",
-    "market": "Chicago",
-    "direction": "down",
-    "signal": "sp_lead",
-    "headline": "Broccoli: shipping point down 13% this week; Chicago hasn't followed yet (-1% this week).",
-    "status": "pending",
-    "moved_pct": NaN
-   },
-   {
-    "first_seen": "2026-11-25",
     "commodity": "Broccoli",
     "market": "New York",
     "direction": "down",
@@ -192,48 +232,8 @@
     "direction": "up",
     "signal": "usda_tone",
     "headline": "Tomatoes, Plum Type: USDA reporters in New York call the market higher (\u201cMarket slightly higher\u201d).",
-    "status": "pending",
-    "moved_pct": NaN
-   },
-   {
-    "first_seen": "2026-11-24",
-    "commodity": "Lettuce, Iceberg",
-    "market": "Chicago",
-    "direction": "down",
-    "signal": "sp_lead",
-    "headline": "Lettuce, Iceberg: shipping point down 26% this week; Chicago hasn't followed yet (+1% this week).",
-    "status": "pending",
-    "moved_pct": NaN
-   },
-   {
-    "first_seen": "2026-11-24",
-    "commodity": "Lettuce, Romaine",
-    "market": "Chicago",
-    "direction": "down",
-    "signal": "sp_lead",
-    "headline": "Lettuce, Romaine: shipping point down 36% this week; Chicago hasn't followed yet (-0% this week).",
-    "status": "pending",
-    "moved_pct": NaN
-   },
-   {
-    "first_seen": "2026-11-20",
-    "commodity": "Tomatoes",
-    "market": "Los Angeles",
-    "direction": "down",
-    "signal": "usda_tone",
-    "headline": "Tomatoes: USDA reporters in Los Angeles call the market lower (\u201cMarket california san diego county cartons 2 layer lower; others steady\u201d).",
     "status": "came true",
-    "moved_pct": -12.7
-   },
-   {
-    "first_seen": "2026-11-20",
-    "commodity": "Lettuce, Romaine",
-    "market": "Chicago",
-    "direction": "down",
-    "signal": "sp_lead",
-    "headline": "Lettuce, Romaine: shipping point down 34% this week; Chicago hasn't followed yet (-2% this week).",
-    "status": "pending",
-    "moved_pct": NaN
+    "moved_pct": 14.2
    }
   ]
  }
