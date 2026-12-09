@@ -115,3 +115,5 @@ sp_lead|Celery|Chicago|up|2026-12-07,2026-12-08,sp_lead,Celery,Chicago,up,Celery
 sp_lead|Celery|Los Angeles|up|2026-12-07,2026-12-08,sp_lead,Celery,Los Angeles,up,Celery: shipping point up 15% this week; Los Angeles hasn't followed yet (+0% this week).
 "sp_lead|Tomatoes, Plum Type|Chicago|up|2026-12-07",2026-12-08,sp_lead,"Tomatoes, Plum Type",Chicago,up,"Tomatoes, Plum Type: shipping point up 26% this week; Chicago hasn't followed yet (+2% this week)."
 usda_tone|Tomatoes|New York|up|2026-12-07,2026-12-08,usda_tone,Tomatoes,New York,up,"Tomatoes: USDA reporters in New York call the market higher (“Market mature greens slightly higher, others about steady”)."
+sp_lead|Strawberries|Chicago|down|2026-12-07,2026-12-09,sp_lead,Strawberries,Chicago,down,Strawberries: shipping point down 12% this week; Chicago hasn't followed yet (+1% this week).
+sp_lead|Strawberries|New York|down|2026-12-07,2026-12-09,sp_lead,Strawberries,New York,down,Strawberries: shipping point down 12% this week; New York hasn't followed yet (-3% this week).
