@@ -1,9 +1,9 @@
 {
- "asOf": "2026-12-09",
+ "asOf": "2026-12-10",
  "forecasts_live": {
-  "scored": 6185,
+  "scored": 6165,
   "since": "2026-09-21",
-  "in_range_pct": 78.0,
+  "in_range_pct": 77.9,
   "miss_pct": 10.6,
   "no_change_miss_pct": 12.3
  },
@@ -11,7 +11,7 @@
   "years": "2021-2026",
   "by_horizon": {
    "1": {
-    "miss_pct": 5.0,
+    "miss_pct": 4.9,
     "no_change_miss_pct": 5.9
    },
    "2": {
@@ -19,11 +19,11 @@
     "no_change_miss_pct": 10.0
    },
    "3": {
-    "miss_pct": 11.6,
+    "miss_pct": 11.5,
     "no_change_miss_pct": 13.0
    },
    "4": {
-    "miss_pct": 13.6,
+    "miss_pct": 13.7,
     "no_change_miss_pct": 15.4
    }
   },
