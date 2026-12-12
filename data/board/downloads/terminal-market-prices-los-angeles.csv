@@ -1,32 +1,33 @@
 ﻿Item,Pack,Growing area,Grade or lot,USDA quote date,Low ($),High ($),Mostly low ($),Mostly high ($),Case price ($),Change from previous quote (%),Usual low for this time of year ($),Usual high for this time of year ($),Versus usual (%),For the season,Next 2 weeks,Expected price in 2 weeks ($),Other areas quoted that day
-Apples (Fuji),"Fuji, cartons tray pack, 72s",Washington,WA Extra Fancy,2026-12-10,42.0,44.0,,,43.0,0.0,32.5,39.1,25.7,High for the season,Steady,43.0,
-Apples (Gala),"Gala, cartons 12 3-lb film bags, 2 1/2"" minimum",Washington,WA Extra Fancy,2026-12-10,28.0,30.0,,,29.0,0.0,27.06,30.99,-1.8,Normal for the season,Steady,29.0,
-Apples (Granny Smith),"Granny Smith, cartons tray pack, 72s",Washington,WA Extra Fancy,2026-12-10,35.0,35.0,,,35.0,0.0,33.1,44.76,-1.0,Normal for the season,Steady,35.0,
-Apples (Honeycrisp),"Honeycrisp, cartons tray pack, 72s",Washington,WA Extra Fancy,2026-12-10,50.0,50.0,,,50.0,0.0,34.89,52.61,4.6,Normal for the season,Steady,50.0,
-Avocados,"Hass, cartons 2 layer, 48s",Mexico,,2026-12-10,48.0,48.0,,,48.0,0.0,35.95,58.32,4.3,Normal for the season,Softening,45.05,
-Bananas,40 lb cartons,Guatemala,,2026-12-10,20.0,22.0,,,21.0,0.0,18.65,21.39,3.1,Normal for the season,Steady,21.1,Costa Rica: 20.00 to 22.00; Ecuador: 20.00 to 22.00; Honduras: 20.00 to 22.00; Mexico: 19.00 to 20.00
-Bell peppers,"Green, 1 1/9 bushel cartons, extra large",Mexico,,2026-12-10,34.0,35.0,,,34.5,0.0,21.13,27.58,31.3,High for the season,Steady,33.39,
-Blueberries,"Flats 12 6-oz cups with lids, medium-large",Mexico,,2026-12-10,22.0,24.0,,,23.0,0.0,19.48,26.49,-5.6,Normal for the season,Steady,22.41,
-Broccoli,"Cartons, bunched 14s",Arizona-California,,2026-12-10,20.0,22.0,,,21.0,0.0,17.07,28.72,-2.4,Normal for the season,Steady,20.65,
-Cabbage,"Round green, 50 lb cartons, medium",California,,2026-12-10,30.0,32.0,,,31.0,0.0,18.44,27.05,49.4,High for the season,Softening,28.62,Illinois: 30.00
-Cantaloupes,"1/2 cartons, 9s",Mexico,,2026-12-10,26.0,26.0,,,26.0,0.0,18.58,27.6,13.8,Normal for the season,Steady,24.92,Guatemala: 38.00
-Carrots,"25 lb sacks loose, jumbo",California,,2026-12-10,10.0,12.0,,,11.0,0.0,13.91,17.05,-25.3,Low for the season,Steady,11.0,
-Cauliflower,"White, cartons film wrapped, 12s",Arizona-California,,2026-12-10,23.0,25.0,,,24.0,-46.1,20.89,43.02,-20.9,Normal for the season,Unsettled,,
-Celery,"Cartons, 2 1/2 dozen",Arizona-California,,2026-12-10,24.0,25.0,,,24.5,0.0,18.75,35.04,3.4,Normal for the season,Firming,30.03,
-Cucumbers,"1 1/9 bushel cartons, large",Mexico,,2026-12-10,18.0,18.0,,,18.0,0.0,19.96,28.33,-24.1,Low for the season,Steady,18.74,
-Grapes,"White seedless, 18-19 lb containers bagged, extra large",Peru,,2026-12-10,42.0,42.0,,,42.0,0.0,28.18,34.47,30.7,High for the season,Steady,42.0,
-Iceberg lettuce,"Cartons, film lined 24s",Arizona-California,,2026-12-10,17.0,18.0,,,17.5,0.0,17.23,40.9,-24.1,Normal for the season,Steady,17.48,
-Lemons,"7/10 bushel cartons, 140s",California,Shippers First Grade,2026-12-10,29.0,30.0,,,29.5,0.0,37.3,54.97,-37.0,Low for the season,Steady,29.54,
-Limes,"Seedless, 40 lb cartons, 200s",Mexico,,2026-12-10,50.0,50.0,,,50.0,0.0,24.83,29.37,91.3,High for the season,Softening,43.76,
-Mushrooms,"White, 10 lb cartons, medium",California,,2026-12-10,26.0,28.0,,,27.0,0.0,25.09,28.67,1.8,Normal for the season,Steady,27.0,Canada: 28.00 to 29.00; Pennsylvania: 26.00
-Onions,"Yellow, 50 lb sacks, jumbo",Washington-Oregon,,2026-12-10,15.0,17.0,,,16.0,0.0,12.67,19.0,7.7,Normal for the season,Steady,16.12,Idaho-Oregon: 15.00; Nevada: 19.00
-Oranges,"Navel, 7/10 bushel cartons, 56s",California,Shippers First Grade,2026-12-10,25.0,26.0,,,25.5,0.0,32.57,39.35,-32.0,Low for the season,Steady,25.52,
-Pineapples,"Cartons 1 layer, 7s",Costa Rica,,2026-12-10,10.0,16.0,11.0,13.0,12.0,-22.6,11.21,13.97,-0.6,Normal for the season,Unsettled,,
-Potatoes,"Russet, 50 lb cartons, 70s",Idaho,U.S. One,2026-12-10,32.0,32.0,,,32.0,0.0,15.74,29.63,57.7,High for the season,Steady,32.0,Washington-Oregon: 30.00
-Roma tomatoes,"Roma, light red-red, 25 lb cartons loose, extra large",Mexico,,2026-12-10,65.0,70.0,,,67.5,-11.2,20.08,34.58,141.6,High for the season,Unsettled,,California: 55.00 to 60.00
-Romaine lettuce,"Cartons film lined, 24s",Arizona-California,,2026-12-10,18.0,19.0,,,18.5,0.0,18.1,33.97,-26.4,Normal for the season,Steady,18.2,
-Strawberries,"Flats 8 1-lb containers with lids, medium-large",Mexico,,2026-12-10,34.0,35.0,,,34.5,0.0,28.78,34.37,5.4,High for the season,Softening,29.97,
-Sweet corn,"White, cartons, 4 dozen",California,,2026-12-10,64.0,68.0,,,66.0,0.0,29.69,39.91,93.8,High for the season,Unsettled,,
-Sweet potatoes,"Orange types, 40 lb cartons",California,U.S. One,2026-12-10,38.0,40.0,,,39.0,0.0,35.94,41.98,-2.4,Normal for the season,Steady,39.0,
-Tomatoes,"Vine ripes, light red-red, cartons 2 layer, 5x5s",Mexico,,2026-12-10,90.0,95.0,,,92.5,0.0,,,,Not enough history,Steady,89.06,California: 85.00 to 90.00
+Apples (Fuji),"Fuji, cartons tray pack, 72s",Washington,WA Extra Fancy,2026-12-11,42.0,44.0,,,43.0,0.0,32.5,39.1,25.7,High for the season,Steady,43.0,
+Apples (Gala),"Gala, cartons 12 3-lb film bags, 2 1/2"" minimum",Washington,WA Extra Fancy,2026-12-11,28.0,30.0,,,29.0,0.0,27.06,30.99,-1.8,Normal for the season,Steady,29.0,
+Apples (Granny Smith),"Granny Smith, cartons tray pack, 72s",Washington,WA Extra Fancy,2026-12-11,35.0,35.0,,,35.0,0.0,33.1,44.76,-1.0,Normal for the season,Steady,35.0,
+Apples (Honeycrisp),"Honeycrisp, cartons tray pack, 72s",Washington,WA Extra Fancy,2026-12-11,50.0,50.0,,,50.0,0.0,34.89,52.61,4.6,Normal for the season,Steady,50.0,
+Avocados,"Hass, cartons 2 layer, 48s",Mexico,,2026-12-11,35.0,35.0,,,35.0,-27.1,35.95,58.32,-23.9,Low for the season,Steady,35.12,
+Bananas,40 lb cartons,Guatemala,,2026-12-11,20.0,22.0,,,21.0,0.0,18.65,21.39,3.1,Normal for the season,Steady,21.1,Costa Rica: 20.00 to 22.00; Ecuador: 20.00 to 22.00; Honduras: 20.00 to 22.00; Mexico: 19.00 to 20.00
+Bell peppers,"Green, 1 1/9 bushel cartons, extra large",Mexico,,2026-12-11,34.0,35.0,,,34.5,0.0,21.13,27.58,31.3,High for the season,Steady,32.81,
+Blueberries,"Flats 12 6-oz cups with lids, medium-large",Mexico,,2026-12-11,28.0,30.0,,,29.0,26.1,19.48,26.49,19.1,High for the season,Steady,27.9,Peru: 28.00 to 30.00
+Broccoli,"Cartons, bunched 14s",Arizona-California,,2026-12-11,20.0,22.0,,,21.0,0.0,17.07,28.72,-2.4,Normal for the season,Steady,20.58,
+Cabbage,"Round green, 50 lb cartons, medium",California,,2026-12-11,30.0,32.0,,,31.0,0.0,18.44,27.05,49.4,High for the season,Softening,28.6,Illinois: 30.00
+Cantaloupes,"1/2 cartons, 9s",Mexico,,2026-12-11,26.0,26.0,,,26.0,0.0,18.58,27.6,13.8,Normal for the season,Steady,25.15,Guatemala: 38.00
+Carrots,"25 lb sacks loose, jumbo",California,,2026-12-11,10.0,12.0,,,11.0,0.0,13.91,17.05,-25.3,Low for the season,Steady,11.0,
+Cauliflower,"White, cartons film wrapped, 12s",Arizona-California,,2026-12-11,23.0,25.0,,,24.0,0.0,20.89,43.02,-20.9,Normal for the season,Steady,24.28,
+Celery,"Cartons, 2 1/2 dozen",Arizona-California,,2026-12-11,24.0,25.0,,,24.5,0.0,18.75,35.04,3.4,Normal for the season,Firming,30.82,
+Cucumbers,"1 1/9 bushel cartons, large",Mexico,,2026-12-11,18.0,18.0,,,18.0,0.0,19.96,28.33,-24.1,Low for the season,Steady,18.68,
+Grapes,"White seedless, 18-19 lb containers bagged, extra large",Peru,,2026-12-11,42.0,42.0,,,42.0,0.0,28.18,34.47,30.7,High for the season,Steady,42.0,
+Iceberg lettuce,"Cartons, film lined 24s",Arizona-California,,2026-12-11,17.0,18.0,,,17.5,0.0,17.23,40.9,-24.1,Normal for the season,Steady,17.46,
+Lemons,"7/10 bushel cartons, 140s",California,Shippers First Grade,2026-12-11,29.0,30.0,,,29.5,0.0,37.3,54.97,-37.0,Low for the season,Steady,29.55,
+Limes,"Seedless, 40 lb cartons, 200s",Mexico,,2026-12-11,50.0,50.0,,,50.0,0.0,24.83,29.37,91.3,High for the season,Softening,44.62,
+Mangoes,"Tommy atkins, flats 1 layer, 7s",Ecuador,,2026-12-11,8.0,9.0,,,8.5,New growing area,8.37,12.38,-17.5,Normal for the season,Firming,9.22,
+Mushrooms,"White, 10 lb cartons, medium",California,,2026-12-11,26.0,28.0,,,27.0,0.0,25.09,28.67,1.8,Normal for the season,Steady,27.0,Canada: 28.00 to 29.00; Pennsylvania: 26.00
+Onions,"Yellow, 50 lb sacks, jumbo",Washington-Oregon,,2026-12-11,15.0,17.0,,,16.0,0.0,12.67,19.0,7.7,Normal for the season,Steady,16.16,Idaho-Oregon: 15.00; Nevada: 19.00
+Oranges,"Navel, 7/10 bushel cartons, 56s",California,Shippers First Grade,2026-12-11,25.0,26.0,,,25.5,0.0,32.57,39.35,-32.0,Low for the season,Steady,25.5,
+Pineapples,"Cartons 1 layer, 7s",Costa Rica,,2026-12-11,10.0,16.0,11.0,13.0,12.0,0.0,11.21,13.97,-0.6,Normal for the season,Unsettled,,
+Potatoes,"Russet, 50 lb cartons, 70s",Idaho,U.S. One,2026-12-11,32.0,32.0,,,32.0,0.0,15.74,29.63,57.7,High for the season,Steady,32.06,Washington-Oregon: 30.00
+Roma tomatoes,"Roma, light red-red, 25 lb cartons loose, extra large",Mexico,,2026-12-11,65.0,70.0,,,67.5,0.0,20.08,34.58,141.6,High for the season,Unsettled,,California: 55.00 to 60.00
+Romaine lettuce,"Cartons film lined, 24s",Arizona-California,,2026-12-11,18.0,19.0,,,18.5,0.0,18.1,33.97,-26.4,Normal for the season,Steady,18.09,
+Strawberries,"Flats 8 1-lb containers with lids, medium-large",Mexico,,2026-12-11,34.0,35.0,,,34.5,0.0,28.78,34.37,5.4,High for the season,Softening,29.6,
+Sweet corn,"White, cartons, 4 dozen",California,,2026-12-11,64.0,68.0,,,66.0,0.0,29.69,39.91,93.8,High for the season,Unsettled,,
+Sweet potatoes,"Orange types, 40 lb cartons",California,U.S. One,2026-12-11,38.0,40.0,,,39.0,0.0,35.94,41.98,-2.4,Normal for the season,Steady,39.0,
+Tomatoes,"Vine ripes, light red-red, cartons 2 layer, 5x5s",Mexico,,2026-12-11,90.0,95.0,,,92.5,0.0,,,,Not enough history,Steady,88.55,California: 85.00 to 90.00
 Watermelons,"Red flesh seedless, cartons, 5s",Mexico,,2026-12-08,38.0,40.0,,,39.0,,33.31,39.59,5.9,Normal for the season,Steady,39.84,

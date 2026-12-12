@@ -1,29 +1,16 @@
 {
- "asOf": "2026-12-11",
+ "asOf": "2026-12-12",
  "alerts": [
-  {
-   "signal": "sp_lead",
-   "commodity": "Celery",
-   "market": "New York",
-   "direction": "up",
-   "headline": "Celery: shipping point up 40% this week; New York hasn't followed yet (+2% this week).",
-   "expect": "Expect New York prices to rise within ~2 weeks.",
-   "record": "New York followed 26 of the last 30 times (normally 32%).",
-   "hit_rate": 0.867,
-   "sp_change": 39.6,
-   "terminal_change": 2.0,
-   "id": "sp_lead|Celery|New York|up|2026-12-07"
-  },
   {
    "signal": "sp_lead",
    "commodity": "Celery",
    "market": "Los Angeles",
    "direction": "up",
-   "headline": "Celery: shipping point up 40% this week; Los Angeles hasn't followed yet (+0% this week).",
+   "headline": "Celery: shipping point up 46% this week; Los Angeles hasn't followed yet (+0% this week).",
    "expect": "Expect Los Angeles prices to rise within ~2 weeks.",
    "record": "Los Angeles followed 15 of the last 19 times (normally 30%).",
    "hit_rate": 0.789,
-   "sp_change": 39.6,
+   "sp_change": 45.7,
    "terminal_change": 0.0,
    "id": "sp_lead|Celery|Los Angeles|up|2026-12-07"
   },
@@ -32,11 +19,11 @@
    "commodity": "Strawberries",
    "market": "Chicago",
    "direction": "down",
-   "headline": "Strawberries: shipping point down 15% this week; Chicago hasn't followed yet (+0% this week).",
+   "headline": "Strawberries: shipping point down 17% this week; Chicago hasn't followed yet (+0% this week).",
    "expect": "Expect Chicago prices to fall within ~2 weeks.",
    "record": "Chicago followed 26 of the last 35 times (normally 40%).",
    "hit_rate": 0.743,
-   "sp_change": -15.5,
+   "sp_change": -16.7,
    "terminal_change": 0.0,
    "id": "sp_lead|Strawberries|Chicago|down|2026-12-07"
   },
