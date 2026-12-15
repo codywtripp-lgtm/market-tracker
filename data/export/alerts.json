@@ -1,42 +1,42 @@
 {
- "asOf": "2026-12-13",
+ "asOf": "2026-12-15",
  "alerts": [
   {
    "signal": "sp_lead",
    "commodity": "Celery",
    "market": "Los Angeles",
    "direction": "up",
-   "headline": "Celery: shipping point up 46% this week; Los Angeles hasn't followed yet (+0% this week).",
+   "headline": "Celery: shipping point up 40% this week; Los Angeles hasn't followed yet (+0% this week).",
    "expect": "Expect Los Angeles prices to rise within ~2 weeks.",
    "record": "Los Angeles followed 15 of the last 19 times (normally 30%).",
    "hit_rate": 0.789,
-   "sp_change": 45.7,
+   "sp_change": 40.1,
    "terminal_change": 0.0,
-   "id": "sp_lead|Celery|Los Angeles|up|2026-12-07"
+   "id": "sp_lead|Celery|Los Angeles|up|2026-12-14"
+  },
+  {
+   "signal": "usda_tone",
+   "commodity": "Lettuce, Iceberg",
+   "market": "Los Angeles",
+   "direction": "down",
+   "headline": "Lettuce, Iceberg: USDA reporters in Los Angeles call the market lower (\u201cMarket lower\u201d).",
+   "expect": "Expect Los Angeles prices to fall next week.",
+   "record": "That happened 46 of the last 61 times (normally 32%).",
+   "hit_rate": 0.754,
+   "id": "usda_tone|Lettuce, Iceberg|Los Angeles|down|2026-12-14"
   },
   {
    "signal": "sp_lead",
    "commodity": "Strawberries",
    "market": "Chicago",
    "direction": "down",
-   "headline": "Strawberries: shipping point down 17% this week; Chicago hasn't followed yet (+0% this week).",
+   "headline": "Strawberries: shipping point down 16% this week; Chicago hasn't followed yet (-1% this week).",
    "expect": "Expect Chicago prices to fall within ~2 weeks.",
    "record": "Chicago followed 26 of the last 35 times (normally 40%).",
    "hit_rate": 0.743,
-   "sp_change": -16.7,
-   "terminal_change": 0.0,
-   "id": "sp_lead|Strawberries|Chicago|down|2026-12-07"
-  },
-  {
-   "signal": "usda_tone",
-   "commodity": "Tomatoes",
-   "market": "New York",
-   "direction": "up",
-   "headline": "Tomatoes: USDA reporters in New York call the market higher (\u201cMarket mature greens slightly higher, others about steady\u201d).",
-   "expect": "Expect New York prices to rise next week.",
-   "record": "That happened 37 of the last 56 times (normally 30%).",
-   "hit_rate": 0.661,
-   "id": "usda_tone|Tomatoes|New York|up|2026-12-07"
+   "sp_change": -16.3,
+   "terminal_change": -1.0,
+   "id": "sp_lead|Strawberries|Chicago|down|2026-12-14"
   }
  ]
 }
