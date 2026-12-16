@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-15",
+ "asOf": "2026-12-16",
  "forecasts_live": {
-  "scored": 7968,
+  "scored": 7974,
   "since": "2026-09-21",
   "in_range_pct": 78.9,
   "miss_pct": 10.3,
@@ -11,30 +11,40 @@
   "years": "2021-2026",
   "by_horizon": {
    "1": {
-    "miss_pct": 4.9,
+    "miss_pct": 5.0,
     "no_change_miss_pct": 5.9
    },
    "2": {
-    "miss_pct": 8.7,
+    "miss_pct": 8.8,
     "no_change_miss_pct": 10.0
    },
    "3": {
     "miss_pct": 11.6,
-    "no_change_miss_pct": 13.0
+    "no_change_miss_pct": 13.1
    },
    "4": {
     "miss_pct": 13.7,
-    "no_change_miss_pct": 15.4
+    "no_change_miss_pct": 15.5
    }
   },
   "range_coverage_pct": 82.2
  },
  "alerts": {
-  "issued": 121,
+  "issued": 122,
   "decided": 103,
   "came_true": 68,
-  "pending": 17,
+  "pending": 18,
   "recent": [
+   {
+    "first_seen": "2026-12-16",
+    "commodity": "Celery",
+    "market": "Chicago",
+    "direction": "up",
+    "signal": "sp_lead",
+    "headline": "Celery: shipping point up 36% this week; Chicago hasn't followed yet (-2% this week).",
+    "status": "pending",
+    "moved_pct": NaN
+   },
    {
     "first_seen": "2026-12-15",
     "commodity": "Strawberries",
@@ -187,6 +197,16 @@
    },
    {
     "first_seen": "2026-12-01",
+    "commodity": "Tomatoes",
+    "market": "New York",
+    "direction": "up",
+    "signal": "usda_tone",
+    "headline": "Tomatoes: USDA reporters in New York call the market higher (\u201cMarket mature greens slightly higher, others steady\u201d).",
+    "status": "came true",
+    "moved_pct": 59.8
+   },
+   {
+    "first_seen": "2026-12-01",
     "commodity": "Celery",
     "market": "New York",
     "direction": "down",
@@ -207,16 +227,6 @@
    },
    {
     "first_seen": "2026-12-01",
-    "commodity": "Tomatoes",
-    "market": "New York",
-    "direction": "up",
-    "signal": "usda_tone",
-    "headline": "Tomatoes: USDA reporters in New York call the market higher (\u201cMarket mature greens slightly higher, others steady\u201d).",
-    "status": "came true",
-    "moved_pct": 59.8
-   },
-   {
-    "first_seen": "2026-12-01",
     "commodity": "Celery",
     "market": "Los Angeles",
     "direction": "down",
@@ -224,16 +234,6 @@
     "headline": "Celery: shipping point down 18% this week; Los Angeles hasn't followed yet (+23% this week).",
     "status": "pending",
     "moved_pct": NaN
-   },
-   {
-    "first_seen": "2026-11-26",
-    "commodity": "Celery",
-    "market": "Los Angeles",
-    "direction": "down",
-    "signal": "sp_lead",
-    "headline": "Celery: shipping point down 11% this week; Los Angeles hasn't followed yet (+23% this week).",
-    "status": "did not happen",
-    "moved_pct": 0.0
    }
   ]
  }

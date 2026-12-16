@@ -120,3 +120,4 @@ sp_lead|Strawberries|New York|down|2026-12-07,2026-12-09,sp_lead,Strawberries,Ne
 sp_lead|Celery|Los Angeles|up|2026-12-14,2026-12-15,sp_lead,Celery,Los Angeles,up,Celery: shipping point up 40% this week; Los Angeles hasn't followed yet (+0% this week).
 "usda_tone|Lettuce, Iceberg|Los Angeles|down|2026-12-14",2026-12-15,usda_tone,"Lettuce, Iceberg",Los Angeles,down,"Lettuce, Iceberg: USDA reporters in Los Angeles call the market lower (“Market lower”)."
 sp_lead|Strawberries|Chicago|down|2026-12-14,2026-12-15,sp_lead,Strawberries,Chicago,down,Strawberries: shipping point down 16% this week; Chicago hasn't followed yet (-1% this week).
+sp_lead|Celery|Chicago|up|2026-12-14,2026-12-16,sp_lead,Celery,Chicago,up,Celery: shipping point up 36% this week; Chicago hasn't followed yet (-2% this week).
