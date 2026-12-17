@@ -121,3 +121,6 @@ sp_lead|Celery|Los Angeles|up|2026-12-14,2026-12-15,sp_lead,Celery,Los Angeles,u
 "usda_tone|Lettuce, Iceberg|Los Angeles|down|2026-12-14",2026-12-15,usda_tone,"Lettuce, Iceberg",Los Angeles,down,"Lettuce, Iceberg: USDA reporters in Los Angeles call the market lower (“Market lower”)."
 sp_lead|Strawberries|Chicago|down|2026-12-14,2026-12-15,sp_lead,Strawberries,Chicago,down,Strawberries: shipping point down 16% this week; Chicago hasn't followed yet (-1% this week).
 sp_lead|Celery|Chicago|up|2026-12-14,2026-12-16,sp_lead,Celery,Chicago,up,Celery: shipping point up 36% this week; Chicago hasn't followed yet (-2% this week).
+"usda_tone|Tomatoes, Plum Type|New York|down|2026-12-14",2026-12-17,usda_tone,"Tomatoes, Plum Type",New York,down,"Tomatoes, Plum Type: USDA reporters in New York call the market lower (“Market slightly lower”)."
+usda_tone|Tomatoes|New York|down|2026-12-14,2026-12-17,usda_tone,Tomatoes,New York,down,"Tomatoes: USDA reporters in New York call the market lower (“Market mature greens slightly lower, others about steady”)."
+"sp_lead|Peppers, Bell Type|Chicago|down|2026-12-14",2026-12-17,sp_lead,"Peppers, Bell Type",Chicago,down,"Peppers, Bell Type: shipping point down 13% this week; Chicago hasn't followed yet (+3% this week)."
