@@ -1,9 +1,9 @@
 {
- "asOf": "2026-12-17",
+ "asOf": "2026-12-18",
  "forecasts_live": {
-  "scored": 7941,
+  "scored": 7925,
   "since": "2026-09-21",
-  "in_range_pct": 78.8,
+  "in_range_pct": 78.9,
   "miss_pct": 10.3,
   "no_change_miss_pct": 12.0
  },
@@ -23,18 +23,38 @@
     "no_change_miss_pct": 13.1
    },
    "4": {
-    "miss_pct": 13.7,
+    "miss_pct": 13.8,
     "no_change_miss_pct": 15.5
    }
   },
   "range_coverage_pct": 82.2
  },
  "alerts": {
-  "issued": 125,
+  "issued": 127,
   "decided": 103,
   "came_true": 68,
-  "pending": 21,
+  "pending": 23,
   "recent": [
+   {
+    "first_seen": "2026-12-18",
+    "commodity": "Broccoli",
+    "market": "Los Angeles",
+    "direction": "up",
+    "signal": "sp_lead",
+    "headline": "Broccoli: shipping point up 11% this week; Los Angeles hasn't followed yet (+0% this week).",
+    "status": "pending",
+    "moved_pct": NaN
+   },
+   {
+    "first_seen": "2026-12-18",
+    "commodity": "Broccoli",
+    "market": "Chicago",
+    "direction": "up",
+    "signal": "sp_lead",
+    "headline": "Broccoli: shipping point up 11% this week; Chicago hasn't followed yet (+1% this week).",
+    "status": "pending",
+    "moved_pct": NaN
+   },
    {
     "first_seen": "2026-12-17",
     "commodity": "Peppers, Bell Type",
@@ -147,21 +167,21 @@
    },
    {
     "first_seen": "2026-12-08",
-    "commodity": "Celery",
-    "market": "Chicago",
-    "direction": "up",
-    "signal": "sp_lead",
-    "headline": "Celery: shipping point up 15% this week; Chicago hasn't followed yet (+2% this week).",
-    "status": "pending",
-    "moved_pct": NaN
-   },
-   {
-    "first_seen": "2026-12-08",
     "commodity": "Tomatoes, Plum Type",
     "market": "New York",
     "direction": "up",
     "signal": "sp_lead",
     "headline": "Tomatoes, Plum Type: shipping point up 26% this week; New York hasn't followed yet (+1% this week).",
+    "status": "pending",
+    "moved_pct": NaN
+   },
+   {
+    "first_seen": "2026-12-08",
+    "commodity": "Celery",
+    "market": "Chicago",
+    "direction": "up",
+    "signal": "sp_lead",
+    "headline": "Celery: shipping point up 15% this week; Chicago hasn't followed yet (+2% this week).",
     "status": "pending",
     "moved_pct": NaN
    },
@@ -212,26 +232,6 @@
     "direction": "down",
     "signal": "sp_lead",
     "headline": "Celery: shipping point down 18% this week; Chicago hasn't followed yet (+5% this week).",
-    "status": "pending",
-    "moved_pct": NaN
-   },
-   {
-    "first_seen": "2026-12-01",
-    "commodity": "Celery",
-    "market": "New York",
-    "direction": "down",
-    "signal": "sp_lead",
-    "headline": "Celery: shipping point down 18% this week; New York hasn't followed yet (+8% this week).",
-    "status": "pending",
-    "moved_pct": NaN
-   },
-   {
-    "first_seen": "2026-12-01",
-    "commodity": "Broccoli",
-    "market": "New York",
-    "direction": "down",
-    "signal": "sp_lead",
-    "headline": "Broccoli: shipping point down 10% this week; New York hasn't followed yet (+4% this week).",
     "status": "pending",
     "moved_pct": NaN
    }

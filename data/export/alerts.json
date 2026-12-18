@@ -1,31 +1,31 @@
 {
- "asOf": "2026-12-17",
+ "asOf": "2026-12-18",
  "alerts": [
   {
    "signal": "sp_lead",
    "commodity": "Celery",
    "market": "Chicago",
    "direction": "up",
-   "headline": "Celery: shipping point up 28% this week; Chicago hasn't followed yet (-4% this week).",
+   "headline": "Celery: shipping point up 25% this week; Chicago hasn't followed yet (-4% this week).",
    "expect": "Expect Chicago prices to rise within ~2 weeks.",
    "record": "Chicago followed 24 of the last 30 times (normally 36%).",
    "hit_rate": 0.8,
-   "sp_change": 27.7,
+   "sp_change": 25.1,
    "terminal_change": -3.7,
    "id": "sp_lead|Celery|Chicago|up|2026-12-14"
   },
   {
    "signal": "sp_lead",
-   "commodity": "Celery",
-   "market": "Los Angeles",
+   "commodity": "Broccoli",
+   "market": "Chicago",
    "direction": "up",
-   "headline": "Celery: shipping point up 28% this week; Los Angeles hasn't followed yet (+0% this week).",
-   "expect": "Expect Los Angeles prices to rise within ~2 weeks.",
-   "record": "Los Angeles followed 15 of the last 19 times (normally 30%).",
-   "hit_rate": 0.789,
-   "sp_change": 27.7,
-   "terminal_change": 0.0,
-   "id": "sp_lead|Celery|Los Angeles|up|2026-12-14"
+   "headline": "Broccoli: shipping point up 11% this week; Chicago hasn't followed yet (+1% this week).",
+   "expect": "Expect Chicago prices to rise within ~2 weeks.",
+   "record": "Chicago followed 43 of the last 54 times (normally 37%).",
+   "hit_rate": 0.796,
+   "sp_change": 10.6,
+   "terminal_change": 1.2,
+   "id": "sp_lead|Broccoli|Chicago|up|2026-12-14"
   },
   {
    "signal": "usda_tone",
@@ -43,12 +43,12 @@
    "commodity": "Strawberries",
    "market": "Chicago",
    "direction": "down",
-   "headline": "Strawberries: shipping point down 21% this week; Chicago hasn't followed yet (-1% this week).",
+   "headline": "Strawberries: shipping point down 26% this week; Chicago hasn't followed yet (-2% this week).",
    "expect": "Expect Chicago prices to fall within ~2 weeks.",
    "record": "Chicago followed 26 of the last 35 times (normally 40%).",
    "hit_rate": 0.743,
-   "sp_change": -21.2,
-   "terminal_change": -0.7,
+   "sp_change": -25.6,
+   "terminal_change": -2.1,
    "id": "sp_lead|Strawberries|Chicago|down|2026-12-14"
   },
   {
@@ -75,16 +75,16 @@
   },
   {
    "signal": "sp_lead",
-   "commodity": "Peppers, Bell Type",
-   "market": "Chicago",
-   "direction": "down",
-   "headline": "Peppers, Bell Type: shipping point down 13% this week; Chicago hasn't followed yet (+3% this week).",
-   "expect": "Expect Chicago prices to fall within ~2 weeks.",
-   "record": "Chicago followed 37 of the last 56 times (normally 35%).",
-   "hit_rate": 0.661,
-   "sp_change": -12.6,
-   "terminal_change": 3.3,
-   "id": "sp_lead|Peppers, Bell Type|Chicago|down|2026-12-14"
+   "commodity": "Broccoli",
+   "market": "Los Angeles",
+   "direction": "up",
+   "headline": "Broccoli: shipping point up 11% this week; Los Angeles hasn't followed yet (+0% this week).",
+   "expect": "Expect Los Angeles prices to rise within ~2 weeks.",
+   "record": "Los Angeles followed 30 of the last 46 times (normally 34%).",
+   "hit_rate": 0.652,
+   "sp_change": 10.6,
+   "terminal_change": 0.0,
+   "id": "sp_lead|Broccoli|Los Angeles|up|2026-12-14"
   }
  ]
 }
