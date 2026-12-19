@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-18",
+ "asOf": "2026-12-19",
  "forecasts_live": {
-  "scored": 7925,
+  "scored": 7911,
   "since": "2026-09-21",
   "in_range_pct": 78.9,
   "miss_pct": 10.3,
@@ -16,7 +16,7 @@
    },
    "2": {
     "miss_pct": 8.8,
-    "no_change_miss_pct": 10.0
+    "no_change_miss_pct": 10.1
    },
    "3": {
     "miss_pct": 11.6,
