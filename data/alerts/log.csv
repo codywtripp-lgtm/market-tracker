@@ -126,3 +126,6 @@ usda_tone|Tomatoes|New York|down|2026-12-14,2026-12-17,usda_tone,Tomatoes,New Yo
 "sp_lead|Peppers, Bell Type|Chicago|down|2026-12-14",2026-12-17,sp_lead,"Peppers, Bell Type",Chicago,down,"Peppers, Bell Type: shipping point down 13% this week; Chicago hasn't followed yet (+3% this week)."
 sp_lead|Broccoli|Chicago|up|2026-12-14,2026-12-18,sp_lead,Broccoli,Chicago,up,Broccoli: shipping point up 11% this week; Chicago hasn't followed yet (+1% this week).
 sp_lead|Broccoli|Los Angeles|up|2026-12-14,2026-12-18,sp_lead,Broccoli,Los Angeles,up,Broccoli: shipping point up 11% this week; Los Angeles hasn't followed yet (+0% this week).
+"sp_lead|Tomatoes, Plum Type|Chicago|down|2026-12-21",2026-12-22,sp_lead,"Tomatoes, Plum Type",Chicago,down,"Tomatoes, Plum Type: shipping point down 11% this week; Chicago hasn't followed yet (+2% this week)."
+"usda_tone|Tomatoes, Plum Type|New York|down|2026-12-21",2026-12-22,usda_tone,"Tomatoes, Plum Type",New York,down,"Tomatoes, Plum Type: USDA reporters in New York call the market lower (“Market slightly lower”)."
+usda_tone|Tomatoes|New York|down|2026-12-21,2026-12-22,usda_tone,Tomatoes,New York,down,"Tomatoes: USDA reporters in New York call the market lower (“Market mature greens slightly lower, others about steady”)."
