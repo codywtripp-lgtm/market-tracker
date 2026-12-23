@@ -1,40 +1,4 @@
 {
- "asOf": "2026-12-22",
- "alerts": [
-  {
-   "signal": "sp_lead",
-   "commodity": "Tomatoes, Plum Type",
-   "market": "Chicago",
-   "direction": "down",
-   "headline": "Tomatoes, Plum Type: shipping point down 11% this week; Chicago hasn't followed yet (+2% this week).",
-   "expect": "Expect Chicago prices to fall within ~2 weeks.",
-   "record": "Chicago followed 23 of the last 29 times (normally 35%).",
-   "hit_rate": 0.793,
-   "sp_change": -11.0,
-   "terminal_change": 1.7,
-   "id": "sp_lead|Tomatoes, Plum Type|Chicago|down|2026-12-21"
-  },
-  {
-   "signal": "usda_tone",
-   "commodity": "Tomatoes, Plum Type",
-   "market": "New York",
-   "direction": "down",
-   "headline": "Tomatoes, Plum Type: USDA reporters in New York call the market lower (\u201cMarket slightly lower\u201d).",
-   "expect": "Expect New York prices to fall next week.",
-   "record": "That happened 43 of the last 60 times (normally 31%).",
-   "hit_rate": 0.717,
-   "id": "usda_tone|Tomatoes, Plum Type|New York|down|2026-12-21"
-  },
-  {
-   "signal": "usda_tone",
-   "commodity": "Tomatoes",
-   "market": "New York",
-   "direction": "down",
-   "headline": "Tomatoes: USDA reporters in New York call the market lower (\u201cMarket mature greens slightly lower, others about steady\u201d).",
-   "expect": "Expect New York prices to fall next week.",
-   "record": "That happened 49 of the last 69 times (normally 37%).",
-   "hit_rate": 0.71,
-   "id": "usda_tone|Tomatoes|New York|down|2026-12-21"
-  }
- ]
+ "asOf": "2026-12-23",
+ "alerts": []
 }
