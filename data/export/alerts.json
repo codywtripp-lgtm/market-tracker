@@ -1,4 +1,55 @@
 {
- "asOf": "2026-12-23",
- "alerts": []
+ "asOf": "2026-12-24",
+ "alerts": [
+  {
+   "signal": "usda_tone",
+   "commodity": "Broccoli",
+   "market": "Los Angeles",
+   "direction": "up",
+   "headline": "Broccoli: USDA reporters in Los Angeles call the market higher (\u201cMarket higher\u201d).",
+   "expect": "Expect Los Angeles prices to rise next week.",
+   "record": "That happened 26 of the last 34 times (normally 24%).",
+   "hit_rate": 0.765,
+   "id": "usda_tone|Broccoli|Los Angeles|up|2026-12-21"
+  },
+  {
+   "signal": "sp_lead",
+   "commodity": "Celery",
+   "market": "New York",
+   "direction": "down",
+   "headline": "Celery: shipping point down 16% this week; New York hasn't followed yet (+5% this week).",
+   "expect": "Expect New York prices to fall within ~2 weeks.",
+   "record": "New York followed 17 of the last 25 times (normally 34%).",
+   "hit_rate": 0.68,
+   "sp_change": -16.1,
+   "terminal_change": 4.7,
+   "id": "sp_lead|Celery|New York|down|2026-12-21"
+  },
+  {
+   "signal": "sp_lead",
+   "commodity": "Celery",
+   "market": "Chicago",
+   "direction": "down",
+   "headline": "Celery: shipping point down 16% this week; Chicago hasn't followed yet (+11% this week).",
+   "expect": "Expect Chicago prices to fall within ~2 weeks.",
+   "record": "Chicago followed 20 of the last 30 times (normally 31%).",
+   "hit_rate": 0.667,
+   "sp_change": -16.1,
+   "terminal_change": 11.3,
+   "id": "sp_lead|Celery|Chicago|down|2026-12-21"
+  },
+  {
+   "signal": "sp_lead",
+   "commodity": "Celery",
+   "market": "Los Angeles",
+   "direction": "down",
+   "headline": "Celery: shipping point down 16% this week; Los Angeles hasn't followed yet (+8% this week).",
+   "expect": "Expect Los Angeles prices to fall within ~2 weeks.",
+   "record": "Los Angeles followed 13 of the last 20 times (normally 34%).",
+   "hit_rate": 0.65,
+   "sp_change": -16.1,
+   "terminal_change": 8.2,
+   "id": "sp_lead|Celery|Los Angeles|down|2026-12-21"
+  }
+ ]
 }

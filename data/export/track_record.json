@@ -1,11 +1,11 @@
 {
- "asOf": "2026-12-23",
+ "asOf": "2026-12-24",
  "forecasts_live": {
-  "scored": 9731,
+  "scored": 9689,
   "since": "2026-09-21",
-  "in_range_pct": 79.6,
+  "in_range_pct": 79.7,
   "miss_pct": 10.1,
-  "no_change_miss_pct": 11.9
+  "no_change_miss_pct": 11.8
  },
  "forecasts_backtest": {
   "years": "2021-2026",
@@ -16,25 +16,65 @@
    },
    "2": {
     "miss_pct": 8.8,
-    "no_change_miss_pct": 10.1
+    "no_change_miss_pct": 10.0
    },
    "3": {
     "miss_pct": 11.6,
     "no_change_miss_pct": 13.1
    },
    "4": {
-    "miss_pct": 13.8,
+    "miss_pct": 13.7,
     "no_change_miss_pct": 15.5
    }
   },
-  "range_coverage_pct": 82.3
+  "range_coverage_pct": 82.2
  },
  "alerts": {
-  "issued": 130,
+  "issued": 134,
   "decided": 110,
   "came_true": 69,
-  "pending": 19,
+  "pending": 23,
   "recent": [
+   {
+    "first_seen": "2026-12-24",
+    "commodity": "Celery",
+    "market": "Los Angeles",
+    "direction": "down",
+    "signal": "sp_lead",
+    "headline": "Celery: shipping point down 16% this week; Los Angeles hasn't followed yet (+8% this week).",
+    "status": "pending",
+    "moved_pct": NaN
+   },
+   {
+    "first_seen": "2026-12-24",
+    "commodity": "Celery",
+    "market": "Chicago",
+    "direction": "down",
+    "signal": "sp_lead",
+    "headline": "Celery: shipping point down 16% this week; Chicago hasn't followed yet (+11% this week).",
+    "status": "pending",
+    "moved_pct": NaN
+   },
+   {
+    "first_seen": "2026-12-24",
+    "commodity": "Celery",
+    "market": "New York",
+    "direction": "down",
+    "signal": "sp_lead",
+    "headline": "Celery: shipping point down 16% this week; New York hasn't followed yet (+5% this week).",
+    "status": "pending",
+    "moved_pct": NaN
+   },
+   {
+    "first_seen": "2026-12-24",
+    "commodity": "Broccoli",
+    "market": "Los Angeles",
+    "direction": "up",
+    "signal": "usda_tone",
+    "headline": "Broccoli: USDA reporters in Los Angeles call the market higher (\u201cMarket higher\u201d).",
+    "status": "pending",
+    "moved_pct": NaN
+   },
    {
     "first_seen": "2026-12-22",
     "commodity": "Tomatoes",
@@ -68,6 +108,16 @@
    {
     "first_seen": "2026-12-18",
     "commodity": "Broccoli",
+    "market": "Chicago",
+    "direction": "up",
+    "signal": "sp_lead",
+    "headline": "Broccoli: shipping point up 11% this week; Chicago hasn't followed yet (+1% this week).",
+    "status": "pending",
+    "moved_pct": NaN
+   },
+   {
+    "first_seen": "2026-12-18",
+    "commodity": "Broccoli",
     "market": "Los Angeles",
     "direction": "up",
     "signal": "sp_lead",
@@ -76,12 +126,12 @@
     "moved_pct": NaN
    },
    {
-    "first_seen": "2026-12-18",
-    "commodity": "Broccoli",
+    "first_seen": "2026-12-17",
+    "commodity": "Peppers, Bell Type",
     "market": "Chicago",
-    "direction": "up",
+    "direction": "down",
     "signal": "sp_lead",
-    "headline": "Broccoli: shipping point up 11% this week; Chicago hasn't followed yet (+1% this week).",
+    "headline": "Peppers, Bell Type: shipping point down 13% this week; Chicago hasn't followed yet (+3% this week).",
     "status": "pending",
     "moved_pct": NaN
    },
@@ -102,16 +152,6 @@
     "direction": "down",
     "signal": "usda_tone",
     "headline": "Tomatoes, Plum Type: USDA reporters in New York call the market lower (\u201cMarket slightly lower\u201d).",
-    "status": "pending",
-    "moved_pct": NaN
-   },
-   {
-    "first_seen": "2026-12-17",
-    "commodity": "Peppers, Bell Type",
-    "market": "Chicago",
-    "direction": "down",
-    "signal": "sp_lead",
-    "headline": "Peppers, Bell Type: shipping point down 13% this week; Chicago hasn't followed yet (+3% this week).",
     "status": "pending",
     "moved_pct": NaN
    },
@@ -158,16 +198,6 @@
    {
     "first_seen": "2026-12-09",
     "commodity": "Strawberries",
-    "market": "New York",
-    "direction": "down",
-    "signal": "sp_lead",
-    "headline": "Strawberries: shipping point down 12% this week; New York hasn't followed yet (-3% this week).",
-    "status": "pending",
-    "moved_pct": NaN
-   },
-   {
-    "first_seen": "2026-12-09",
-    "commodity": "Strawberries",
     "market": "Chicago",
     "direction": "down",
     "signal": "sp_lead",
@@ -176,32 +206,12 @@
     "moved_pct": NaN
    },
    {
-    "first_seen": "2026-12-08",
-    "commodity": "Celery",
-    "market": "Chicago",
-    "direction": "up",
-    "signal": "sp_lead",
-    "headline": "Celery: shipping point up 15% this week; Chicago hasn't followed yet (+2% this week).",
-    "status": "pending",
-    "moved_pct": NaN
-   },
-   {
-    "first_seen": "2026-12-08",
-    "commodity": "Celery",
+    "first_seen": "2026-12-09",
+    "commodity": "Strawberries",
     "market": "New York",
-    "direction": "up",
+    "direction": "down",
     "signal": "sp_lead",
-    "headline": "Celery: shipping point up 15% this week; New York hasn't followed yet (+0% this week).",
-    "status": "pending",
-    "moved_pct": NaN
-   },
-   {
-    "first_seen": "2026-12-08",
-    "commodity": "Tomatoes, Plum Type",
-    "market": "New York",
-    "direction": "up",
-    "signal": "sp_lead",
-    "headline": "Tomatoes, Plum Type: shipping point up 26% this week; New York hasn't followed yet (+1% this week).",
+    "headline": "Strawberries: shipping point down 12% this week; New York hasn't followed yet (-3% this week).",
     "status": "pending",
     "moved_pct": NaN
    },
@@ -214,16 +224,6 @@
     "headline": "Tomatoes: USDA reporters in New York call the market higher (\u201cMarket mature greens slightly higher, others about steady\u201d).",
     "status": "did not happen",
     "moved_pct": -3.5
-   },
-   {
-    "first_seen": "2026-12-08",
-    "commodity": "Celery",
-    "market": "Los Angeles",
-    "direction": "up",
-    "signal": "sp_lead",
-    "headline": "Celery: shipping point up 15% this week; Los Angeles hasn't followed yet (+0% this week).",
-    "status": "pending",
-    "moved_pct": NaN
    },
    {
     "first_seen": "2026-12-08",
