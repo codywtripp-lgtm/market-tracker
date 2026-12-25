@@ -133,3 +133,5 @@ usda_tone|Broccoli|Los Angeles|up|2026-12-21,2026-12-24,usda_tone,Broccoli,Los A
 sp_lead|Celery|New York|down|2026-12-21,2026-12-24,sp_lead,Celery,New York,down,Celery: shipping point down 16% this week; New York hasn't followed yet (+5% this week).
 sp_lead|Celery|Chicago|down|2026-12-21,2026-12-24,sp_lead,Celery,Chicago,down,Celery: shipping point down 16% this week; Chicago hasn't followed yet (+11% this week).
 sp_lead|Celery|Los Angeles|down|2026-12-21,2026-12-24,sp_lead,Celery,Los Angeles,down,Celery: shipping point down 16% this week; Los Angeles hasn't followed yet (+8% this week).
+sp_lead|Broccoli|Chicago|up|2026-12-21,2026-12-25,sp_lead,Broccoli,Chicago,up,Broccoli: shipping point up 39% this week; Chicago hasn't followed yet (+0% this week).
+usda_tone|Tomatoes|New York|up|2026-12-21,2026-12-25,usda_tone,Tomatoes,New York,up,"Tomatoes: USDA reporters in New York call the market higher (“Market vine ripes on the vine slightly higher, others about steady”)."

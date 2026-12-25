@@ -1,6 +1,19 @@
 {
- "asOf": "2026-12-24",
+ "asOf": "2026-12-25",
  "alerts": [
+  {
+   "signal": "sp_lead",
+   "commodity": "Broccoli",
+   "market": "Chicago",
+   "direction": "up",
+   "headline": "Broccoli: shipping point up 39% this week; Chicago hasn't followed yet (+0% this week).",
+   "expect": "Expect Chicago prices to rise within ~2 weeks.",
+   "record": "Chicago followed 43 of the last 54 times (normally 37%).",
+   "hit_rate": 0.796,
+   "sp_change": 39.3,
+   "terminal_change": 0.4,
+   "id": "sp_lead|Broccoli|Chicago|up|2026-12-21"
+  },
   {
    "signal": "usda_tone",
    "commodity": "Broccoli",
@@ -17,12 +30,12 @@
    "commodity": "Celery",
    "market": "New York",
    "direction": "down",
-   "headline": "Celery: shipping point down 16% this week; New York hasn't followed yet (+5% this week).",
+   "headline": "Celery: shipping point down 18% this week; New York hasn't followed yet (+0% this week).",
    "expect": "Expect New York prices to fall within ~2 weeks.",
    "record": "New York followed 17 of the last 25 times (normally 34%).",
    "hit_rate": 0.68,
-   "sp_change": -16.1,
-   "terminal_change": 4.7,
+   "sp_change": -18.2,
+   "terminal_change": 0.0,
    "id": "sp_lead|Celery|New York|down|2026-12-21"
   },
   {
@@ -30,25 +43,36 @@
    "commodity": "Celery",
    "market": "Chicago",
    "direction": "down",
-   "headline": "Celery: shipping point down 16% this week; Chicago hasn't followed yet (+11% this week).",
+   "headline": "Celery: shipping point down 18% this week; Chicago hasn't followed yet (+8% this week).",
    "expect": "Expect Chicago prices to fall within ~2 weeks.",
    "record": "Chicago followed 20 of the last 30 times (normally 31%).",
    "hit_rate": 0.667,
-   "sp_change": -16.1,
-   "terminal_change": 11.3,
+   "sp_change": -18.2,
+   "terminal_change": 8.2,
    "id": "sp_lead|Celery|Chicago|down|2026-12-21"
+  },
+  {
+   "signal": "usda_tone",
+   "commodity": "Tomatoes",
+   "market": "New York",
+   "direction": "up",
+   "headline": "Tomatoes: USDA reporters in New York call the market higher (\u201cMarket vine ripes on the vine slightly higher, others about steady\u201d).",
+   "expect": "Expect New York prices to rise next week.",
+   "record": "That happened 37 of the last 56 times (normally 30%).",
+   "hit_rate": 0.661,
+   "id": "usda_tone|Tomatoes|New York|up|2026-12-21"
   },
   {
    "signal": "sp_lead",
    "commodity": "Celery",
    "market": "Los Angeles",
    "direction": "down",
-   "headline": "Celery: shipping point down 16% this week; Los Angeles hasn't followed yet (+8% this week).",
+   "headline": "Celery: shipping point down 18% this week; Los Angeles hasn't followed yet (+4% this week).",
    "expect": "Expect Los Angeles prices to fall within ~2 weeks.",
    "record": "Los Angeles followed 13 of the last 20 times (normally 34%).",
    "hit_rate": 0.65,
-   "sp_change": -16.1,
-   "terminal_change": 8.2,
+   "sp_change": -18.2,
+   "terminal_change": 4.0,
    "id": "sp_lead|Celery|Los Angeles|down|2026-12-21"
   }
  ]
